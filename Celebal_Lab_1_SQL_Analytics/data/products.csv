@@ -1,0 +1,9 @@
+product_id,sku,product_name,category,unit_price
+101,EL-101,Wireless Mouse,Electronics,799.00
+102,EL-102,USB-C Hub,Electronics,2499.00
+103,HM-201,Steel Bottle,Home,599.00
+104,BK-301,Data Engineering Basics,Books,899.00
+105,EL-105,Bluetooth Speaker,Electronics,3299.00
+106,HM-206,Desk Lamp,Home,1299.00
+107,SP-401,Yoga Mat,Sports,999.00
+108,BK-308,SQL Practice Workbook,Books,499.00

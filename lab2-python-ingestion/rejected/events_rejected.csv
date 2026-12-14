@@ -1,0 +1,10 @@
+event_id,order_id,event_time,event_type,source,rejection_reason
+E015,,2025-01-23 12:00:00,payment_confirmed,web,missing order_id
+E019,1011,2025-13-45 10:00:00,order_placed,web,invalid event_time
+E021,abc,2025-02-05 13:10:00,order_placed,web,invalid order_id data type
+E022,1014,2025-02-07 15:50:00,order_placed,,missing source
+E025,1017,invalid_time,order_placed,mobile,invalid event_time
+E027,-105,2025-02-18 16:45:00,payment_confirmed,web,invalid order_id (must be positive)
+E030,1022,2025-02-24 13:40:00,,web,missing event_type
+E004,1002,2025-01-08 14:20:00,shipped,warehouse,duplicate event_id
+E018,1010,2025-01-29 18:00:00,shipped,warehouse,duplicate event_id

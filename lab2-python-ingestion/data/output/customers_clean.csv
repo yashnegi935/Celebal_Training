@@ -1,0 +1,23 @@
+customer_id,name,city,state,signup_date,segment
+C001,Aarav Mehta,Jaipur,RJ,2025-01-05,Consumer
+C002,Diya Sharma,Pune,MH,2025-01-08,Corporate
+C003,Kabir Rao,Bengaluru,KA,2025-01-10,Consumer
+C004,Mira Iyer,Chennai,TN,2025-01-12,Home Office
+C005,Ishaan Das,Kolkata,WB,2025-01-15,Consumer
+C006,Naina Shah,Ahmedabad,GJ,2025-01-18,Corporate
+C007,Rohan Kapoor,Delhi,DL,2025-01-20,Consumer
+C008,Sara Khan,Hyderabad,TS,2025-01-22,Home Office
+C009,Dev Patel,Surat,GJ,2025-01-25,Consumer
+C010,Anaya Sen,Mumbai,MH,2025-01-28,Corporate
+C012,Leela Nair,Kochi,KL,2025-02-03,Consumer
+C013,Arjun Verma,Lucknow,UP,2025-02-05,Home Office
+C014,Pooja Kulkarni,Nagpur,MH,2025-02-07,Corporate
+C015,Karan Malhotra,Chandigarh,PB,2025-02-10,Consumer
+C016,Sneha Reddy,Visakhapatnam,AP,2025-02-12,Consumer
+C018,Tanya Gupta,Indore,MP,2025-02-16,Consumer
+C020,Nikhil Jain,Vadodara,GJ,2025-02-20,Consumer
+C021,Riya Deshmukh,Thane,MH,2025-02-22,Corporate
+C023,Meera Krishnan,Coimbatore,TN,2025-02-25,Home Office
+C024,Aditya Menon,Thiruvananthapuram,KL,2025-02-27,Consumer
+C026,Pranav Kulkarni,Nashik,MH,2025-03-03,Consumer
+C028,Varun Saxena,Noida,UP,2025-03-07,Corporate

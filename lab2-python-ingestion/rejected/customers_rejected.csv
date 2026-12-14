@@ -1,0 +1,9 @@
+customer_id,name,city,state,signup_date,segment,rejection_reason
+C011,Vikram Joshi,,MH,2025-02-01,Consumer,missing city
+C017,Rahul Bose,Bhopal,MP,2025-02-30,Corporate,invalid signup_date
+C019,,Jaipur,RJ,2025-02-18,Home Office,missing name
+C022,Siddharth Roy,Patna,BR,not_a_date,Consumer,invalid signup_date
+C025,Kavya Shetty,Mangaluru,KA,2025-03-01,12345,invalid segment value
+C027,Anjali Mishra,Varanasi,UP,2025-03-05,,missing segment
+C005,Ishaan Das,Kolkata,WB,2025-01-15,Consumer,duplicate customer_id
+C012,Leela Nair,Kochi,KL,2025-02-03,Consumer,duplicate customer_id

@@ -1,0 +1,19 @@
+2026-12-14 02:08:43,078 - INFO - Ingestion pipeline started
+2026-12-14 02:08:43,096 - INFO - Loaded 30 customer rows and 40 event rows
+2026-12-14 02:08:50,950 - INFO - Customers processed - Valid: 22, Rejected: 8
+2026-12-14 02:08:50,951 - INFO - Events processed - Valid: 31, Rejected: 9
+2026-12-14 02:08:50,953 - INFO - Ingestion pipeline completed successfully
+2026-12-14 02:08:56,135 - INFO - Customers processed - Valid: 22, Rejected: 8
+2026-12-14 02:08:56,136 - INFO - Events processed - Valid: 31, Rejected: 9
+2026-12-14 02:08:56,137 - INFO - Ingestion pipeline completed successfully
+2026-12-14 02:08:59,474 - INFO - Ingestion pipeline started
+2026-12-14 02:08:59,486 - INFO - Loaded 30 customer rows and 40 event rows
+2026-12-14 02:09:01,087 - INFO - Customers processed - Valid: 22, Rejected: 8
+2026-12-14 02:09:01,089 - INFO - Events processed - Valid: 31, Rejected: 9
+2026-12-14 02:09:01,090 - INFO - Ingestion pipeline completed successfully
+2026-12-14 02:13:38,362 - INFO - Customers processed - Valid: 22, Rejected: 8
+2026-12-14 02:13:38,363 - INFO - Events processed - Valid: 31, Rejected: 9
+2026-12-14 02:13:38,364 - INFO - Ingestion pipeline completed successfully
+2026-12-14 02:27:35,526 - INFO - Customers processed - Valid: 22, Rejected: 8
+2026-12-14 02:27:35,528 - INFO - Events processed - Valid: 31, Rejected: 9
+2026-12-14 02:27:35,528 - INFO - Ingestion pipeline completed successfully

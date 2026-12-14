@@ -1,0 +1,9 @@
+{
+  "customers_input": "data/input/customers.csv",
+  "events_input": "data/input/events.json",
+  "customers_output": "data/output/customers_clean.csv",
+  "events_output": "data/output/events_clean.csv",
+  "customers_rejected": "rejected/customers_rejected.csv",
+  "events_rejected": "rejected/events_rejected.csv",
+  "log_file": "logs/ingestion.log"
+}

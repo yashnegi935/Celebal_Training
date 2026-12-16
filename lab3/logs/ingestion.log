@@ -1,0 +1,10 @@
+2026-12-15 23:52:21,651 - INFO - Lab 3 API-to-Raw ingestion started
+2026-12-15 23:52:21,652 - INFO - Fetching page 1 from https://jsonplaceholder.typicode.com/users
+2026-12-15 23:52:22,508 - INFO - Fetched 5 records from page 1
+2026-12-15 23:52:22,508 - INFO - Fetching page 2 from https://jsonplaceholder.typicode.com/users
+2026-12-15 23:52:23,419 - INFO - Fetched 5 records from page 2
+2026-12-15 23:52:23,419 - INFO - Fetching page 3 from https://jsonplaceholder.typicode.com/users
+2026-12-15 23:52:23,989 - INFO - No more records on page 3. Pagination complete.
+2026-12-15 23:52:23,991 - INFO - Saved raw JSON to /Users/yashnegi/Desktop/celebal training/lab3/raw/users_raw.json with status=success and 10 records
+2026-12-15 23:52:24,069 - INFO - Saved processed CSV to /Users/yashnegi/Desktop/celebal training/lab3/processed/users_processed.csv with 10 rows
+2026-12-15 23:52:24,069 - INFO - Lab 3 API-to-Raw ingestion finished
